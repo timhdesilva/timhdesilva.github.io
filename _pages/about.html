@@ -1,34 +1,46 @@
 ---
 permalink: /
-title: ""
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-<p>
+<div class="intro">
+  <div>
+    <h1>{{ site.author.name }}</h1>
+    <p class="role">{{ site.author.bio }} &nbsp;·&nbsp; {{ site.author.location }}</p>
+  </div>
+  <img src="{{ site.author.avatar }}" alt="{{ site.author.name }}">
+  <p class="contact">
+    {%- for link in site.data.contact %}
+    <a href="{{ link.url }}">{% include icons/{{ link.icon }}.svg %}{{ link.name }}</a>
+    {%- endfor %}
+  </p>
+</div>
+
+<div class="prose">
+<p class="lead">
   Welcome!
 </p>
 <p>
-  I am currently an Assistant Professor of Finance at the <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://www.gsb.stanford.edu/">Stanford Graduate School of Business</a>, where I am a Spence Faculty Scholar for 2026–2027. I am also a Faculty Fellow at the <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://siepr.stanford.edu/">Stanford Institute for Economic Policy Research</a> (SIEPR), a Faculty Affiliate at the <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://hai.stanford.edu/">Stanford Human-Centered Artificial Intelligence Institute</a> (HAI), and an Affiliated Researcher at the <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://mitsloan.mit.edu/cfi/about-us-consumer-finance-initiative">MIT Sloan Consumer Finance Initiative</a> (CFI). You can find my Stanford faculty page <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://www.gsb.stanford.edu/faculty-research/faculty/tim-de-silva#about">here</a>.
+  I am currently an Assistant Professor of Finance at the <a href="https://www.gsb.stanford.edu/">Stanford Graduate School of Business</a>, where I am a Spence Faculty Scholar for 2026–2027. I am also a Faculty Fellow at the <a href="https://siepr.stanford.edu/">Stanford Institute for Economic Policy Research</a> (SIEPR), a Faculty Affiliate at the <a href="https://hai.stanford.edu/">Stanford Human-Centered Artificial Intelligence Institute</a> (HAI), and an Affiliated Researcher at the <a href="https://mitsloan.mit.edu/cfi/about-us-consumer-finance-initiative">MIT Sloan Consumer Finance Initiative</a> (CFI). You can find my Stanford faculty page <a href="https://www.gsb.stanford.edu/faculty-research/faculty/tim-de-silva#about">here</a>.
 </p>
 <p>
   I received a Ph.D. in Finance from the MIT Sloan School of Management in 2024. Prior to my Ph.D., I received a B.A. in Mathematics and Financial Economics from Claremont McKenna College and worked at Morgan Stanley and Analytic Investors.
 </p>
 <p>
-  My <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://www.timdesilva.me/research/">research</a> is broadly within economics and finance, with a focus on the following areas:
-  <ul>
-    <li>Household Finance</li>
-    <li>Macroeconomics</li>
-    <li>Behavioral Economics</li>
-    <li>Public Finance</li>
-    <li>Asset Pricing</li>
-  </ul>
+  My <a href="/research/">research</a> is broadly within economics and finance, with a focus on the following areas:
 </p>
+<ul class="areas">
+  <li>Household Finance</li>
+  <li>Macroeconomics</li>
+  <li>Behavioral Economics</li>
+  <li>Public Finance</li>
+  <li>Asset Pricing</li>
+</ul>
 
 <!-- <p>
   <strong>Open Predoctoral Research Fellow Position:</strong>
-  I am currently hiring a predoctoral research fellow to work with me on various projects in household finance, macroeconomics, behavioral economics, and public finance. More information on the position and requirements is available <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://www.gsb.stanford.edu/programs/research-fellows/academic-experience/dedicated-track/projects">here</a>. Applications can be submitted <a style="text-decoration:none; color:rgb(177, 119, 48); font-weight:bold" href="https://applygsb.stanford.edu/apply/">here</a>. Please reach out to me with any questions!
+  I am currently hiring a predoctoral research fellow to work with me on various projects in household finance, macroeconomics, behavioral economics, and public finance. More information on the position and requirements is available <a href="https://www.gsb.stanford.edu/programs/research-fellows/academic-experience/dedicated-track/projects">here</a>. Applications can be submitted <a href="https://applygsb.stanford.edu/apply/">here</a>. Please reach out to me with any questions!
 </p> -->
+</div>

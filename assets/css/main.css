@@ -1,0 +1,111 @@
+/* Colors */
+:root {
+  --gold: #B17730;
+  --ink: #24211e;
+  --muted: #5f5a54;
+  --rule: #e8e3db;
+  --rule-light: #f1ede7;
+  --sans: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* Base */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 18.5px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 740px; margin: 0 auto; padding: 0 28px; }
+
+/* Header and footer */
+.site-header { border-bottom: 1px solid var(--rule); }
+.site-header .wrap { display: flex; justify-content: space-between; align-items: baseline; padding-top: 26px; padding-bottom: 18px; }
+.brand { font-weight: 600; font-size: 20px; text-decoration: none; }
+.site-header nav a { font-family: var(--sans); font-size: 14px; color: var(--muted); text-decoration: none; margin-left: 24px; padding-bottom: 5px; }
+.site-header nav a:hover { color: var(--ink); }
+.site-header nav a.on { color: var(--ink); border-bottom: 2px solid var(--gold); }
+.site-footer { border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 13px; color: var(--muted); padding: 26px 0 40px; margin-top: 72px; }
+
+/* Home: name, photo, and contact links */
+.intro { display: grid; grid-template-columns: 1fr 168px; gap: 24px 28px; align-items: end; padding: 64px 0 36px; border-bottom: 1px solid var(--rule); }
+.intro h1 { font-size: 50px; line-height: 1.04; font-weight: 600; letter-spacing: -.018em; margin: 0 0 14px; }
+.intro .role { font-size: 19px; color: var(--muted); margin: 0; font-style: italic; }
+.intro img { width: 168px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; display: block; }
+.contact { grid-column: 1 / -1; font-family: var(--sans); font-size: 14px; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 15px; }
+.contact a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+.contact a:hover { color: var(--gold); }
+.contact svg { width: 14px; height: 14px; flex: none; }
+
+/* Body text */
+.prose { padding-top: 34px; }
+.prose p { margin: 0 0 1.05em; }
+.prose .lead { font-size: 24px; margin-bottom: .6em; }
+.prose a { color: var(--gold); text-decoration: none; font-weight: 600; }
+.prose a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.areas { list-style: none; padding: 0; margin: .4em 0 0; columns: 2; column-gap: 40px; }
+.areas li { padding: 2px 0 2px 22px; position: relative; }
+.areas li::before { content: ""; position: absolute; left: 0; top: .82em; width: 10px; height: 1px; background: var(--gold); }
+
+/* Page titles and sections */
+.page-title { font-size: 44px; font-weight: 600; letter-spacing: -.015em; margin: 56px 0 8px; }
+.toc { font-family: var(--sans); font-size: 14px; margin: 0 0 20px; }
+.toc a { color: var(--muted); text-decoration: none; margin-right: 20px; }
+.toc a:hover { color: var(--gold); }
+section { margin-top: 44px; }
+section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+
+/* Papers and discussions */
+.paper { padding: 26px 0 24px; border-bottom: 1px solid var(--rule-light); }
+.paper:last-child { border-bottom: 0; }
+.paper h3 { font-size: 21px; line-height: 1.32; margin: 0 0 6px; font-weight: 600; }
+.paper h3 a { color: var(--gold); text-decoration: none; }
+.paper h3 a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.paper .note { font-weight: 400; color: var(--muted); font-size: 17px; }
+.talk h3 { color: var(--ink); }
+.by { margin: 0; color: var(--muted); font-size: 17px; }
+.by a { text-decoration: none; color: var(--muted); border-bottom: 1px solid #d9d3ca; }
+.by a:hover { color: var(--ink); }
+.venue { margin: 2px 0 0; font-size: 17px; }
+.venue.status { font-style: italic; }
+.honors { font-family: var(--sans); font-size: 13.5px; line-height: 1.55; color: var(--muted); margin: 10px 0 0; }
+.honors div { margin-top: 3px; }
+.honors b { font-weight: 600; color: var(--ink); }
+.honors a { color: var(--muted); text-decoration: none; border-bottom: 1px solid #ddd6cc; }
+.honors a:hover { color: var(--ink); }
+.actions { font-family: var(--sans); font-size: 14px; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.actions a, .actions button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
+.actions button::after { content: " +"; color: var(--gold); }
+.actions button[aria-expanded="true"]::after { content: " \2212"; }
+.actions a::after { content: " \2197"; color: #a8a097; font-size: 12px; }
+.actions a:hover, .actions button:hover { color: var(--gold); }
+.abstract { margin: 14px 0 0; padding: 2px 0 2px 20px; border-left: 2px solid var(--gold); font-size: 17px; line-height: 1.65; color: #3a3631; }
+
+/* Racing */
+.photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0 0; }
+.photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.lists { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 8px; }
+.lists h2 { font-size: 20px; font-weight: 600; margin: 0 0 10px; }
+.plain { list-style: none; padding: 0; margin: 0; font-size: 16.5px; line-height: 1.5; }
+.plain li { padding: 7px 0; border-top: 1px solid var(--rule-light); }
+.prose .plain a { color: var(--ink); font-weight: 400; }
+.prose .plain a:hover { color: var(--gold); text-decoration: none; }
+
+/* Phones */
+@media (max-width: 640px) {
+  body { font-size: 17.5px; }
+  .site-header .wrap { flex-direction: column; gap: 10px; }
+  .site-header nav a { margin: 0 14px 0 0; font-size: 13.5px; }
+  .intro { grid-template-columns: 1fr; padding-top: 36px; }
+  .intro img { width: 120px; grid-row: 1; }
+  .intro h1 { font-size: 40px; }
+  .areas, .lists { columns: 1; grid-template-columns: 1fr; }
+  .photos { grid-template-columns: 1fr; }
+  .page-title { font-size: 36px; margin-top: 36px; }
+}

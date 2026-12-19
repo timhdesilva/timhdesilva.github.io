@@ -1,0 +1,19 @@
+# Links under the name on the home page; icon is a file in _includes/icons/
+- name: Email
+  url: mailto:tdesilva@stanford.edu
+  icon: email
+- name: Google Scholar
+  url: https://scholar.google.com/citations?user=XexBre4AAAAJ&hl=en
+  icon: googlescholar
+- name: GitHub
+  url: https://github.com/timhdesilva
+  icon: github
+- name: LinkedIn
+  url: https://www.linkedin.com/in/timhdesilva
+  icon: linkedin
+- name: X
+  url: https://x.com/timdesilva
+  icon: x
+- name: YouTube
+  url: https://www.youtube.com/@timhdesilva
+  icon: youtube

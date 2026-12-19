@@ -1,16 +1,12 @@
-# main links links
+# Top navigation
 main:
   - title: "Home"
-    url: /about/
-
+    url: /
   - title: "CV"
     url: /files/cv.pdf
-
   - title: "Research"
     url: /research/
-
   - title: "Discussions"
-    url: /discussions/    
-    
+    url: /discussions/
   - title: "Racing"
     url: /racing/

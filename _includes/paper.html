@@ -1,0 +1,34 @@
+{%- assign p = include.paper -%}
+{%- assign n = p.coauthors | size -%}
+<article class="paper">
+  <h3><a href="{{ p.url }}">{{ p.title }}</a>{% if p.note %} <span class="note">{{ p.note }}</span>{% endif %}</h3>
+  {%- if n > 0 %}
+  <p class="by">with
+    {%- for a in p.coauthors -%}
+      {%- if forloop.first == false -%}{%- if forloop.last -%}{%- if n > 2 -%},{%- endif %} and {% else %}, {% endif -%}{%- else %} {% endif -%}
+      {%- if a.url -%}<a href="{{ a.url }}">{{ a.name }}</a>{%- else -%}{{ a.name }}{%- endif -%}
+    {%- endfor -%}
+  </p>
+  {%- endif %}
+  {%- if p.status %}
+  <p class="venue status">{{ p.status }}</p>
+  {%- elsif p.venue %}
+  <p class="venue"><em>{{ p.venue }}</em>, {{ p.year }}</p>
+  {%- endif %}
+  {%- if p.awards or p.honor or p.media %}
+  <div class="honors">
+    {%- if p.awards %}<div><b>Awards:</b> {{ p.awards }}</div>{% endif -%}
+    {%- if p.honor %}<div>{{ p.honor }}</div>{% endif -%}
+    {%- if p.media %}<div><b>Media Coverage:</b> {% for m in p.media %}<a href="{{ m.url }}">{{ m.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</div>{% endif -%}
+  </div>
+  {%- endif %}
+  {%- if p.abstract or p.links %}
+  <p class="actions">
+    {%- if p.abstract %}<button type="button" data-abstract="{{ p.id }}" aria-expanded="false" aria-controls="{{ p.id }}">Abstract</button>{% endif -%}
+    {%- for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor -%}
+  </p>
+  {%- endif %}
+  {%- if p.abstract %}
+  <div class="abstract" id="{{ p.id }}" hidden>{{ p.abstract }}</div>
+  {%- endif %}
+</article>
