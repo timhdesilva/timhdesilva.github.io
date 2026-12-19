@@ -28,7 +28,7 @@ img { max-width: 100%; }
 .site-header { border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 26px; padding-bottom: 18px; }
 .brand-wrap { display: flex; align-items: center; gap: 10px; }
-.brand { font-weight: 600; font-size: 20px; text-decoration: none; }
+.brand { font-weight: 600; font-size: 20px; line-height: 20px; text-decoration: none; }
 .logo { height: 20px; width: auto; display: block; }
 .site-header nav { margin-left: auto; }
 .site-header nav a { font-family: var(--sans); font-size: 14px; color: var(--muted); text-decoration: none; margin-left: 24px; padding-bottom: 5px; }

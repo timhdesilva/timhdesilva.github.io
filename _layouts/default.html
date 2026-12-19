@@ -20,8 +20,8 @@
   <header class="site-header">
     <div class="wrap">
       <div class="brand-wrap">
-        {% unless page.url == "/" %}<a class="brand" href="/">{{ site.title }}</a>{% endunless %}
         <img class="logo" src="/images/stanford.png" alt="Stanford University">
+        {% unless page.url == "/" %}<a class="brand" href="/">{{ site.title }}</a>{% endunless %}
       </div>
       <nav>
         {%- for item in site.data.navigation.main %}
