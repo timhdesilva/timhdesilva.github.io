@@ -28,6 +28,7 @@ img { max-width: 100%; }
 .site-header { border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; justify-content: space-between; align-items: baseline; padding-top: 26px; padding-bottom: 18px; }
 .brand { font-weight: 600; font-size: 20px; text-decoration: none; }
+.site-header nav { margin-left: auto; }
 .site-header nav a { font-family: var(--sans); font-size: 14px; color: var(--muted); text-decoration: none; margin-left: 24px; padding-bottom: 5px; }
 .site-header nav a:hover { color: var(--ink); }
 .site-header nav a.on { color: var(--ink); border-bottom: 2px solid var(--gold); }
@@ -66,6 +67,7 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 .paper:last-child { border-bottom: 0; }
 .paper h3 { font-size: 21px; line-height: 1.32; margin: 0 0 6px; font-weight: 600; }
 .paper h3 a { color: var(--gold); text-decoration: none; }
+.paper h3 a::after { content: "\00a0\2197"; color: #a8a097; font-size: 15px; font-weight: 400; }
 .paper h3 a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .paper .note { font-weight: 400; color: var(--muted); font-size: 17px; }
 .talk h3 { color: var(--ink); }
@@ -94,7 +96,8 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 .lists h2 { font-size: 20px; font-weight: 600; margin: 0 0 10px; }
 .plain { list-style: none; padding: 0; margin: 0; font-size: 16.5px; line-height: 1.5; }
 .plain li { padding: 7px 0; border-top: 1px solid var(--rule-light); }
-.prose .plain a { color: var(--ink); font-weight: 400; }
+.prose .plain a { color: var(--ink); font-weight: 400; display: inline-flex; align-items: baseline; gap: 8px; }
+.plain svg { width: 14px; height: 14px; flex: none; position: relative; top: 2px; }
 .prose .plain a:hover { color: var(--gold); text-decoration: none; }
 
 /* Phones */

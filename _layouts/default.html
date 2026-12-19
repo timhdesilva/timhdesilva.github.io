@@ -19,7 +19,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/">{{ site.title }}</a>
+      {% unless page.url == "/" %}<a class="brand" href="/">{{ site.title }}</a>{% endunless %}
       <nav>
         {%- for item in site.data.navigation.main %}
         <a href="{{ item.url }}"{% if page.url == item.url %} class="on" aria-current="page"{% endif %}>{{ item.title }}</a>
