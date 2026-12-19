@@ -1,6 +1,6 @@
 # Papers shown on the Research page, grouped into sections in display order.
 # Fields: title, url (paper PDF), note, coauthors, status (shown instead of venue),
-# venue + year, awards (HTML, shown after "Awards:"), honor (HTML, no label),
+# venue + year, awards (HTML, shown after "Awards:"),
 # media, links (extra buttons), abstract (HTML).
 
 - section: "Working Papers"
@@ -281,7 +281,7 @@
       url: "https://digitalcommons.iwu.edu/uer/vol14/iss1/8/"
       venue: "Undergraduate Economic Review"
       year: 2017
-      honor: "Winner of <em>Best Senior Thesis in Financial Economics</em> at Claremont McKenna College"
+      awards: "Winner of Best Senior Thesis in Financial Economics at Claremont McKenna College"
       abstract: >-
         Over the past couple of decades, the number of volatility indices has increased rapidly. Although
         the dynamics of realized volatility spillover have been studied extensively, very few studies exist

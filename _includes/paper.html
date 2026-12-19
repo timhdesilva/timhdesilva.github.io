@@ -15,10 +15,9 @@
   {%- elsif p.venue %}
   <p class="venue"><em>{{ p.venue }}</em>, {{ p.year }}</p>
   {%- endif %}
-  {%- if p.awards or p.honor or p.media %}
+  {%- if p.awards or p.media %}
   <div class="honors">
     {%- if p.awards %}<div><b>Awards:</b> {{ p.awards }}</div>{% endif -%}
-    {%- if p.honor %}<div>{{ p.honor }}</div>{% endif -%}
     {%- if p.media %}<div><b>Media Coverage:</b> {% for m in p.media %}<a href="{{ m.url }}">{{ m.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</div>{% endif -%}
   </div>
   {%- endif %}

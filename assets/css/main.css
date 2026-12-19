@@ -26,8 +26,10 @@ img { max-width: 100%; }
 
 /* Header and footer */
 .site-header { border-bottom: 1px solid var(--rule); }
-.site-header .wrap { display: flex; justify-content: space-between; align-items: baseline; padding-top: 26px; padding-bottom: 18px; }
+.site-header .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 26px; padding-bottom: 18px; }
+.brand-wrap { display: flex; align-items: center; gap: 12px; }
 .brand { font-weight: 600; font-size: 20px; text-decoration: none; }
+.logo { height: 30px; width: auto; display: block; }
 .site-header nav { margin-left: auto; }
 .site-header nav a { font-family: var(--sans); font-size: 14px; color: var(--muted); text-decoration: none; margin-left: 24px; padding-bottom: 5px; }
 .site-header nav a:hover { color: var(--ink); }
@@ -103,7 +105,8 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 /* Phones */
 @media (max-width: 640px) {
   body { font-size: 17.5px; }
-  .site-header .wrap { flex-direction: column; gap: 10px; }
+  .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .site-header nav { margin-left: 0; }
   .site-header nav a { margin: 0 14px 0 0; font-size: 13.5px; }
   .intro { grid-template-columns: 1fr; padding-top: 36px; }
   .intro img { width: 120px; grid-row: 1; }
