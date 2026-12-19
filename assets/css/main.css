@@ -67,7 +67,6 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 .paper:last-child { border-bottom: 0; }
 .paper h3 { font-size: 21px; line-height: 1.32; margin: 0 0 6px; font-weight: 600; }
 .paper h3 a { color: var(--gold); text-decoration: none; }
-.paper h3 a::after { content: "\00a0\2197"; color: #a8a097; font-size: 15px; font-weight: 400; }
 .paper h3 a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .paper .note { font-weight: 400; color: var(--muted); font-size: 17px; }
 .talk h3 { color: var(--ink); }
@@ -85,7 +84,7 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 .actions a, .actions button { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
 .actions button::after { content: " +"; color: var(--gold); }
 .actions button[aria-expanded="true"]::after { content: " \2212"; }
-.actions a::after { content: " \2197"; color: #a8a097; font-size: 12px; }
+.actions a::after, .paper h3 a::after, .news a::after { content: "\00a0\2197"; font-family: var(--sans); font-size: 12px; font-weight: 400; color: #a8a097; }
 .actions a:hover, .actions button:hover { color: var(--gold); }
 .abstract { margin: 14px 0 0; padding: 2px 0 2px 20px; border-left: 2px solid var(--gold); font-size: 17px; line-height: 1.65; color: #3a3631; }
 
@@ -97,6 +96,7 @@ section h2 { font-size: 25px; font-weight: 600; margin: 0 0 6px; padding-bottom:
 .plain { list-style: none; padding: 0; margin: 0; font-size: 16.5px; line-height: 1.5; }
 .plain li { padding: 7px 0; border-top: 1px solid var(--rule-light); }
 .prose .plain a { color: var(--ink); font-weight: 400; display: inline-flex; align-items: baseline; gap: 8px; }
+.prose .news a { display: inline; }
 .plain svg { width: 14px; height: 14px; flex: none; position: relative; top: 2px; }
 .prose .plain a:hover { color: var(--gold); text-decoration: none; }
 
