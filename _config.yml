@@ -10,7 +10,6 @@ timezone: America/Los_Angeles
 author:
   name: "Tim de Silva"
   bio: "Economist at Stanford University"
-  location: "Palo Alto, CA"
   avatar: "/images/profile.jpg"
 
 # Build
