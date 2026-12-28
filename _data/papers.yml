@@ -63,6 +63,8 @@
       media:
         - name: "Financial Times"
           url: "https://www.ft.com/content/0ffce28a-376e-45d8-a919-c0c9d99c0975"
+        - name: "Bloomberg"
+          url: "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds"
         - name: "USA Today"
           url: "https://www.usatoday.com/story/money/2026/05/15/should-ai-be-financial-adviser-study/90063619007/"
         - name: "VoxEU"
