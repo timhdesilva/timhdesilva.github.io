@@ -76,6 +76,8 @@
       links:
         - name: "Summary"
           url: "https://x.com/timdesilva/status/2084473867893137594?s=46&t=76_4lXfnbnm0ef-h8p9UlA"
+        - name: "Video"
+          url: "https://www.youtube.com/watch?v=ERiv7oSQtSQ"
       abstract: >-
         We ask a representative sample to write prompts seeking spending and investing advice from LLMs,
         then simulate the lifetime effects of following it. Following GPT-5.2's advice would move
